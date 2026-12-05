@@ -1,0 +1,18 @@
+{
+	"ulid": "01M91N3247DGY2HMM4MQ0TXAG7",
+	"minTime": 1796414946388,
+	"maxTime": 1796421600000,
+	"stats": {
+		"numSamples": 6376777,
+		"numFloatSamples": 6376777,
+		"numSeries": 1177,
+		"numChunks": 54373
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01M91N3247DGY2HMM4MQ0TXAG7"
+		]
+	},
+	"version": 1
+}

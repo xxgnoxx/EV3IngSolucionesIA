@@ -1,0 +1,18 @@
+{
+	"ulid": "01M94037MGJ4ZGRVT67K4PG67R",
+	"minTime": 1796421600000,
+	"maxTime": 1796428800000,
+	"stats": {
+		"numSamples": 6721512,
+		"numFloatSamples": 6721512,
+		"numSeries": 1054,
+		"numChunks": 57012
+	},
+	"compaction": {
+		"level": 1,
+		"sources": [
+			"01M94037MGJ4ZGRVT67K4PG67R"
+		]
+	},
+	"version": 1
+}
