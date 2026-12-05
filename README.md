@@ -5,7 +5,7 @@ Repositorio que contiene la API de carga de datos, conectándose a la API de Sup
 ├──data = Datos relacionados a Grafana  
 ├──README.md = Archivo readme  
 ├──EV3Agentes.py = Script con agentes  
-├──.gitignore = Archivos para no subir en el repositorio  
+├──prometheus.yml = Archivo de configuración de Prometheus
 
 # Instrucciones de instalación (ejecución local)  
 1. Clonar el repositorio (git clone https://github.com/xxgnoxx/EV3IngSolucionesIA)   
